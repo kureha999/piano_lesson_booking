@@ -81,7 +81,7 @@ group :test do
   # system spec（ブラウザでの操作の確認）[https://github.com/teamcapybara/capybara]
   gem "capybara", "~> 3.40"
   # system spec で Chrome を直接操作するドライバー（MIT。ChromeDriver は不要）[https://github.com/rubycdp/cuprite]
-  gem "cuprite", "~> 0.20"
+  gem "cuprite", "~> 0.21"
 end
 
 group :development do
